@@ -59,12 +59,29 @@ export default function BlogPage() {
               </span>
 
               <div className="flex-1 min-w-0">
-                <h2
-                  className="text-sm font-display font-semibold mb-1 group-hover:text-white transition-colors"
-                  style={{ color: "var(--text-primary)" }}
-                >
-                  {post.title}
-                </h2>
+                
+<div className="flex items-center gap-2 flex-wrap mb-1">
+  <h2
+    className="text-sm font-display font-semibold group-hover:text-white transition-colors"
+    style={{ color: "var(--text-primary)" }}
+  >
+    {post.title}
+  </h2>
+
+  {post.slug === "development-uat-production-environments" && (
+    <span
+      className="text-[9px] font-semibold tracking-wider px-2 py-0.5 rounded-full"
+      style={{
+        color: "#4ade80",
+        backgroundColor: "rgba(74, 222, 128, 0.10)",
+        border: "1px solid rgba(74, 222, 128, 0.25)",
+      }}
+    >
+      NEW
+    </span>
+  )}
+</div>
+
                 <p
                   className="text-xs leading-relaxed mb-2 line-clamp-2"
                   style={{ color: "var(--text-secondary)" }}

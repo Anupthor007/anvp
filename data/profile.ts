@@ -1,19 +1,21 @@
 
 export const profile = {
   name: "Anup Thorat",
-  title: "AI Engineer | Data Analyst | ML Engineer",
+  title: "Gen AI Engineer | Machine Learning | Cloud & Dev",
   email: "anupthorat060@gmail.com", 
 
   short_bio:
-    "Final-year B.Tech student in Artificial Intelligence and Data Science with hands-on experience in building AI-powered applications, backend systems, and data-driven solutions. Passionate about Generative AI, agent-based systems, and solving real-world problems using machine learning and automation.",
+    "B.Tech graduate in Artificial Intelligence and Data Science, currently working as an IT Officer at HDFC Bank. Interested in AI engineering, DevOps, backend systems, and building reliable technology solutions. Exploring the intersection of intelligent applications, automation, and enterprise infrastructure.",
 
-  long_bio: `I'm a final-year B.Tech student specializing in Artificial Intelligence and Data Science at Yashoda Technical Campus, graduating in 2026.
+  long_bio: `I'm an Artificial Intelligence and Data Science graduate, currently working as an IT Officer at HDFC Bank.
 
-My focus is on building production-grade AI systems — from RAG pipelines and autonomous agents to full-stack AI applications. I care deeply about systems that actually work in the real world, not just in notebooks.
+My interests lie in AI engineering, backend development, DevOps, and understanding how large-scale enterprise systems work behind the scenes. I enjoy exploring how technology moves from an idea to a working application, whether it's building AI-powered tools, experimenting with LLMs and autonomous agents, or understanding the infrastructure that keeps applications running reliably.
 
-Currently exploring: on-premises AI deployment, local LLM inference, and agentic architectures that solve meaningful problems.
+I've worked on projects involving Generative AI, RAG pipelines, autonomous browser agents, and full-stack applications. I'm also continuously learning about Linux, cloud technologies, CI/CD, system design, and automation.
 
-When I'm not building, I'm breaking things to understand them better.`,
+Currently focused on growing as an engineer, strengthening my technical foundations, and building things that solve real-world problems.
+
+I believe the best way to learn technology is to build, experiment, break things, and understand why they work.`,
 
   skills: {
     programming: ["Python", "JavaScript", "SQL"],

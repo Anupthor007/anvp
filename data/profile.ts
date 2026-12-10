@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Anup Thorat",
-  title: "Gen AI Engineer | Machine Learning | Cloud & Dev",
+  title: "Gen AI Engineer | Machine Learning | Cloud & DevOps",
   email: "anupthorat060@gmail.com", 
 
   short_bio:
